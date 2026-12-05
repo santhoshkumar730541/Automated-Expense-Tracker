@@ -1,0 +1,21 @@
+Date,Description,Amount,Category,Account,Auto_Category,Month
+2026-01-01,House Rent,10000,Rent,Bank,Rent,2026-01
+2026-01-02,Grocery Store,2500,Food,UPI,Food,2026-01
+2026-01-03,Petrol,1500,Transport,UPI,Transport,2026-01
+2026-01-05,Netflix,499,Entertainment,Card,Entertainment,2026-01
+2026-01-10,Restaurant,800,Food,UPI,Food,2026-01
+2026-01-15,Electricity Bill,1200,Utilities,Bank,Utilities,2026-01
+2026-01-20,Shopping,2000,Shopping,Card,Shopping,2026-01
+2026-02-01,House Rent,10000,Rent,Bank,Rent,2026-02
+2026-02-03,Grocery Store,3000,Food,UPI,Food,2026-02
+2026-02-05,Petrol,1800,Transport,UPI,Transport,2026-02
+2026-02-10,Netflix,499,Entertainment,Card,Entertainment,2026-02
+2026-02-15,Restaurant,1000,Food,UPI,Food,2026-02
+2026-02-20,Shopping,1500,Shopping,Card,Shopping,2026-02
+2026-03-01,House Rent,10000,Rent,Bank,Rent,2026-03
+2026-03-03,Grocery Store,2800,Food,UPI,Food,2026-03
+2026-03-05,Petrol,1600,Transport,UPI,Transport,2026-03
+2026-03-10,Netflix,499,Entertainment,Card,Entertainment,2026-03
+2026-03-15,Electricity Bill,1400,Utilities,Bank,Utilities,2026-03
+2026-03-20,Restaurant,900,Food,UPI,Food,2026-03
+2026-03-25,Shopping,2500,Shopping,Card,Shopping,2026-03

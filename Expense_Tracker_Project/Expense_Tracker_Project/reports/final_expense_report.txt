@@ -1,0 +1,47 @@
+
+========================================
+   AUTOMATED EXPENSE TRACKER REPORT
+========================================
+
+Total Expenses: Rs. 55997
+Average Transaction: Rs. 2799.85
+Highest Expense: Rs. 10000
+Lowest Expense: Rs. 499
+
+Total Transactions: 20
+
+----------------------------------------
+CATEGORY-WISE EXPENSES
+----------------------------------------
+Category
+Entertainment     1497
+Food             11000
+Rent             30000
+Shopping          6000
+Transport         4900
+Utilities         2600
+
+----------------------------------------
+MONTHLY EXPENSES
+----------------------------------------
+Month
+2026-01    18499
+2026-02    17799
+2026-03    19699
+
+----------------------------------------
+RECURRING EXPENSES
+----------------------------------------
+                  Transaction_Count  Total_Amount  Average_Amount
+Description                                                      
+Electricity Bill                  2          2600     1300.000000
+Grocery Store                     3          8300     2766.666667
+House Rent                        3         30000    10000.000000
+Netflix                           3          1497      499.000000
+Petrol                            3          4900     1633.333333
+Restaurant                        3          2700      900.000000
+Shopping                          3          6000     2000.000000
+
+========================================
+       END OF REPORT
+========================================
